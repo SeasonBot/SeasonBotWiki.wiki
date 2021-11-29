@@ -1,5 +1,9 @@
-# Category 1
+User runnable commands
 
-# Category 2
+# Game
  
-# Category 3
+# Scores
+
+# Fun
+
+# Help
